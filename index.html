@@ -1,0 +1,1301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 30: Festividades e Datas Comemorativas - Francês</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fontes Google (Playfair para títulos, Inter para leitura limpa) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --france-blue: #0055A4;
+            --france-red: #EF4135;
+            --france-white: #FFFFFF;
+            --text-dark: #1f2937;
+            --bg-color: #f3f4f6;
+            --card-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--bg-color); 
+            color: var(--text-dark); 
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .title-font { font-family: 'Playfair Display', serif; }
+        .fr-blue-text { color: var(--france-blue); }
+        .fr-red-text { color: var(--france-red); }
+
+        /* Container Principal com margens seguras para Mobile */
+        .page-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+            min-height: 100vh;
+            box-shadow: 0 0 20px rgba(0,0,0,0.05);
+        }
+
+        /* Botão Menu (Topo e Rodapé) */
+        .menu-btn {
+            display: block;
+            background-color: var(--text-dark);
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1em;
+            margin-bottom: 30px;
+            transition: all 0.3s ease;
+            box-shadow: var(--card-shadow);
+        }
+        .menu-btn:hover {
+            background-color: var(--france-blue);
+            transform: translateY(-2px);
+        }
+
+        /* Cabeçalho da Aula */
+        .lesson-header { 
+            padding: 2rem 1.5rem; 
+            background: linear-gradient(to bottom right, #f0f5ff, #e0ebff);
+            border-left: 8px solid var(--france-blue); 
+            text-align: center; 
+            border-radius: 12px; 
+            margin-bottom: 2.5rem;
+        }
+        .lesson-header h2 { font-size: 1.2rem; color: var(--france-red); font-weight: 700; text-transform: uppercase; letter-spacing: 1px;}
+        .lesson-header h1 { font-size: 2.4rem; color: var(--france-blue); margin: 0.5rem 0; line-height: 1.2; }
+        .lesson-header p { font-size: 1.05rem; color: #4b5563; margin-top: 1rem; }
+
+        /* Títulos de Seção */
+        .section-header { 
+            font-family: 'Playfair Display', serif; 
+            font-size: 1.8rem; 
+            color: var(--france-blue); 
+            border-bottom: 3px solid var(--france-blue); 
+            padding-bottom: 0.5rem; 
+            margin-top: 2.5rem; 
+            margin-bottom: 1.5rem; 
+            display: flex; 
+            align-items: center; 
+        }
+        .section-header span { font-size: 2rem; margin-right: 0.8rem; }
+
+        /* Caixas de Texto (Gramática/Dicas) */
+        .grammar-box { 
+            background-color: #f9fafb; 
+            border: 1px solid #e5e7eb; 
+            border-radius: 12px; 
+            padding: 1.5rem; 
+            margin-bottom: 1.5rem; 
+        }
+        .grammar-box h4 { 
+            font-family: 'Playfair Display', serif; 
+            font-size: 1.4rem; 
+            color: var(--france-blue); 
+            margin-top: 0; 
+            margin-bottom: 1rem; 
+        }
+        
+        /* Dica de Pronúncia */
+        .pronunciation-tip { 
+            background-color: #fffbe6; 
+            border: 1px solid #fde68a; 
+            border-left: 5px solid #f59e0b; 
+            padding: 1.5rem; 
+            margin-top: 1.5rem; 
+            margin-bottom: 1.5rem;
+            border-radius: 12px; 
+        }
+        .pronunciation-tip h4 { color: #b45309; font-family: 'Playfair Display', serif; font-size: 1.3rem; margin-bottom: 0.8rem; margin-top: 0;}
+        .ipa-sound { font-weight: bold; color: #b45309; }
+
+        /* Tabelas Clássicas Otimizadas (Para Gramática) */
+        .table-wrapper { overflow-x: auto; margin-top: 1rem; margin-bottom: 1rem; border-radius: 8px; border: 1px solid #d1d5db; }
+        .grammar-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; min-width: 400px; }
+        .grammar-table th, .grammar-table td { border: 1px solid #d1d5db; padding: 12px; text-align: left; vertical-align: middle; }
+        .grammar-table th { background-color: #dbeafe; color: #1e3a8a; font-weight: 600; }
+        .grammar-table tr:nth-child(even) { background-color: #f3f4f6; }
+
+        /* Botão de Áudio Inline (Para as Tabelas de Gramática) */
+        .inline-audio-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1.1em;
+            margin-left: 6px;
+            color: var(--france-blue);
+            transition: transform 0.2s;
+            padding: 0;
+            vertical-align: middle;
+        }
+        .inline-audio-btn:hover {
+            transform: scale(1.2);
+        }
+
+        /* ========================================================
+           GRID RESPONSIVO DE CARDS (Para Frases e Vocabulário)
+           ======================================================== */
+        .vocab-grid {
+            display: grid;
+            grid-template-columns: 1fr; /* 1 coluna no mobile */
+            gap: 15px;
+            margin-top: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+        @media (min-width: 600px) {
+            .vocab-grid { grid-template-columns: 1fr 1fr; } /* 2 colunas no desktop/tablet */
+        }
+
+        .vocab-item {
+            background-color: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            padding: 16px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            border-left: 4px solid var(--france-blue);
+        }
+
+        /* Topo do Card: Exemplo em Francês + Botão de Áudio */
+        .vocab-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #f3f4f6;
+        }
+        .vocab-fr {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            padding-right: 10px;
+        }
+        .vocab-ipa-word {
+            display: block;
+            font-family: Consolas, monospace;
+            font-size: 0.9rem;
+            color: var(--france-red);
+            margin-top: 4px;
+        }
+        
+        /* Botão de Áudio */
+        .audio-btn {
+            background-color: #f0f5ff;
+            border: 1px solid #dbeafe;
+            border-radius: 50%;
+            width: 44px;
+            height: 44px;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s;
+            flex-shrink: 0;
+            color: var(--france-blue);
+        }
+        .audio-btn:hover, .audio-btn:active {
+            background-color: var(--france-blue);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        /* Detalhes do Card */
+        .vocab-details {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .vocab-pt {
+            font-size: 0.95rem;
+            color: #374151;
+            font-weight: 600;
+        }
+        .vocab-tip {
+            font-size: 0.85rem;
+            color: #6b7280;
+            font-style: italic;
+            background: #f9fafb;
+            padding: 6px;
+            border-radius: 4px;
+            margin-top: 4px;
+        }
+
+        /* Texto e Quiz */
+        .text-container { background-color: #fff; border: 1px solid #e5e7eb; padding: 1.5rem; border-radius: 12px; line-height: 1.6; margin-bottom: 1.5rem;}
+        .quiz-container { background-color: #f0f5ff; border: 1px solid #93c5fd; padding: 1.5rem; margin-top: 1.5rem; border-radius: 12px; }
+        .quiz-container ol { list-style-type: decimal; padding-left: 1.5rem; }
+        .quiz-container li { margin-bottom: 1rem; font-weight: 600;}
+        .quiz-container ul { list-style-type: upper-alpha; padding-left: 1.5rem; margin-top: 0.5rem; font-weight: 400;}
+        
+        /* Secção 6: Exercícios */
+        .exercises-container { background-color: #fafafa; border: 1px solid #e5e7eb; padding: 1.5rem; border-radius: 12px; }
+        .exercises-container ol { list-style-type: decimal; padding-left: 1.5rem; }
+        .exercises-container li { margin-bottom: 0.8rem; }
+        .fill-in-blank { display: inline-block; width: 100px; border-bottom: 1px solid #999; margin: 0 5px; text-align: center; }
+
+        /* Acordeão (Gabarito) */
+        details { cursor: pointer; margin-top: 1.5rem; background: white; border: 1px solid #e5e7eb; border-radius: 8px; padding: 10px; }
+        summary { font-weight: 600; color: var(--france-blue); padding-left: 5px; outline: none; }
+        .answer { background-color: #e0f2fe; padding: 1rem; border-radius: 5px; margin-top: 1rem; font-size: 0.95rem; color: #1e3a8a;}
+
+        /* Rodapé */
+        .page-footer { margin-top: 3rem; padding-top: 1rem; text-align: center; }
+        .footer-line { display: flex; height: 4px; width: 100%; margin-top: 1rem; }
+    </style>
+</head>
+<body>
+
+    <div class="page-container">
+        
+        <!-- Botão Voltar ao Menu (TOPO) -->
+        <a href="https://espaco-liberdade.github.io/FRA/" class="menu-btn">
+            ⬅ VOLTAR AO MENU PRINCIPAL
+        </a>
+
+        <!-- Secção 1: Apresentação da Aula -->
+        <header class="lesson-header">
+            <h2>Aula 30</h2>
+            <h1 class="title-font">Festividades e Datas Comemorativas</h1>
+            <p><strong>Tema Central:</strong> Falar de tradições (Natal, Páscoa, aniversário). <br>
+            <strong>Foco Gramatical:</strong> Preposições de tempo (<code>depuis</code>, <code>pendant</code>, <code>il y a</code>).</p>
+        </header>
+
+        <!-- Secção 2: Aula Gramatical -->
+        <section>
+            <h3 class="section-header"><span>📖</span>Aula Gramatical</h3>
+            
+            <div class="grammar-box">
+                <h4>Subtópico 1: Preposições de Tempo - <code>Depuis</code>, <code>Pendant</code>, <code>Il y a</code></h4>
+                <p>Estas três preposições são essenciais para situar ações no tempo, mas são frequentemente confundidas. É crucial compreender a diferença entre elas.</p>
+                
+                <div class="table-wrapper mt-4">
+                    <table class="grammar-table">
+                        <thead>
+                            <tr>
+                                <th>Preposição</th>
+                                <th>Uso Principal</th>
+                                <th>Tempo Verbal Comum</th>
+                                <th>Exemplo</th>
+                                <th>Tradução</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>DEPUIS</strong></td>
+                                <td>Indica a <strong>duração de uma ação que começou no passado e continua no presente</strong>. É o ponto de partida de uma ação inacabada.</td>
+                                <td>Presente</td>
+                                <td>J'habite à Lisbonne <strong>depuis</strong> 2020. <button class="inline-audio-btn text-xs" onclick="playAudio(`J'habite à Lisbonne depuis 2020.`)">🔊</button></td>
+                                <td>Moro em Lisboa <strong>desde</strong> 2020.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>PENDANT</strong></td>
+                                <td>Indica a <strong>duração limitada de uma ação</strong>, seja no passado, presente ou futuro. A ação tem um início e um fim definidos.</td>
+                                <td>Passé Composé / Futuro</td>
+                                <td>J'ai habité à Paris <strong>pendant</strong> deux ans. <button class="inline-audio-btn text-xs" onclick="playAudio(`J'ai habité à Paris pendant deux ans.`)">🔊</button></td>
+                                <td>Morei em Paris <strong>durante</strong> dois anos.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>IL Y A</strong></td>
+                                <td>Indica <strong>há quanto tempo uma ação aconteceu</strong> no passado. Situa um evento num ponto específico do passado, em relação ao presente.</td>
+                                <td>Passé Composé</td>
+                                <td>Je suis arrivé en France <strong>il y a</strong> trois ans. <button class="inline-audio-btn text-xs" onclick="playAudio(`Je suis arrivé en France il y a trois ans.`)">🔊</button></td>
+                                <td>Cheguei a França <strong>há</strong> três anos.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="grammar-box">
+                <h4>Subtópico 2: Como escolher a preposição certa?</h4>
+                <p>Para não se enganar, faça a si mesmo a pergunta certa:</p>
+                
+                <ul class="list-disc pl-5 mt-4 space-y-4 text-gray-700">
+                    <li>A ação <strong>ainda continua</strong>? → Use <strong>DEPUIS</strong>.<br>
+                        <em>Ex: Nous préparons Noël <strong>depuis</strong> une semaine. <button class="inline-audio-btn text-xs" onclick="playAudio(`Nous préparons Noël depuis une semaine.`)">🔊</button> (Ainda estamos a preparar).</em>
+                    </li>
+                    <li>A ação teve uma <strong>duração definida e já acabou</strong> (ou vai ter no futuro)? → Use <strong>PENDANT</strong>.<br>
+                        <em>Ex: Nous avons fêté Noël <strong>pendant</strong> trois jours. <button class="inline-audio-btn text-xs" onclick="playAudio(`Nous avons fêté Noël pendant trois jours.`)">🔊</button> (A festa durou três dias e acabou).</em>
+                    </li>
+                    <li>A pergunta é "<strong>quando</strong> aconteceu?", e a resposta é "há X tempo"? → Use <strong>IL Y A</strong>.<br>
+                        <em>Ex: J'ai ouvert mes cadeaux <strong>il y a</strong> une heure. <button class="inline-audio-btn text-xs" onclick="playAudio(`J'ai ouvert mes cadeaux il y a une heure.`)">🔊</button> (A ação aconteceu há uma hora).</em>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="pronunciation-tip">
+                <h4>💡 Dica de Pronúncia: O <code>y</code> em <code>il y a</code></h4>
+                <p>A expressão <code>il y a</code> é quase sempre contraída na fala do dia a dia. Em vez de se ouvir claramente as três sílabas /il i a/, é muito comum ouvir-se apenas <strong>"ya"</strong> <span class="ipa-sound">/ja/</span>.</p>
+                <p class="mt-2">Exemplo escrito: <em>Il y a un cadeau pour toi.</em> <button class="inline-audio-btn text-sm" onclick="playAudio(`Il y a un cadeau pour toi.`)">🔊</button><br>
+                Exemplo falado: <em><strong>"Ya"</strong> un cadeau pour toi.</em> <span class="ipa-sound">/ja ɛ̃ ka.do puʁ twa/</span><br>
+                Ouvir e praticar esta contração fará com que a sua compreensão e a sua fala soem muito mais naturais.</p>
+            </div>
+        </section>
+
+        <!-- Secção 3: Frases do Tema (Convertidas em Mobile Cards) -->
+        <section>
+            <h3 class="section-header"><span>🗣️</span>Frases do Tema</h3>
+            <p class="mb-4 text-gray-600">Ouça atentamente a pronúncia de cada frase e tente repetir em voz alta. Clique no botão de áudio 🔊 para escutar a voz nativa.</p>
+
+            <!-- Grupo 1: Datas Festivas e Aniversários -->
+            <h4 class="title-font text-2xl text-center fr-blue-text mt-8 mb-4">Datas Festivas e Aniversários</h4>
+            <div class="vocab-grid">
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Joyeux anniversaire ! J'ai un cadeau pour toi. <span class="vocab-ipa-word">/ʒwa.jø.z‿ a.ni.vɛʁ.sɛʁ ʒe ɛ̃ ka.do puʁ twa/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Joyeux anniversaire ! J'ai un cadeau pour toi.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Feliz aniversário! Tenho um presente para ti.</div>
+                        <div class="vocab-tip">Pronúncia: juá-iê-za-ni-vér-sér. jê an ca-dô pur tuá</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Nous fêtons Noël en famille depuis toujours. <span class="vocab-ipa-word">/nu fɛ.tɔ̃ no.ɛl ɑ̃ fa.mij də.pɥi tu.ʒuʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Nous fêtons Noël en famille depuis toujours.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Nós festejamos o Natal em família desde sempre.</div>
+                        <div class="vocab-tip">Pronúncia: nu fê-ton no-éle an fa-mí-ie de-puí tu-júr</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">J'ai reçu cette carte de vœux il y a deux jours. <span class="vocab-ipa-word">/ʒe ʁə.sy sɛt kaʁt də vø il i a dø ʒuʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`J'ai reçu cette carte de vœux il y a deux jours.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Recebi este cartão de boas festas há dois dias.</div>
+                        <div class="vocab-tip">Pronúncia: jê Re-su séte cárte de vé i li á dé júr</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Nous avons voyagé pendant les vacances de Pâques. <span class="vocab-ipa-word">/nu.z‿ a.vɔ̃ vwa.ja.ʒe pɑ̃.dɑ̃ le va.kɑ̃s də pak/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Nous avons voyagé pendant les vacances de Pâques.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Nós viajámos durante as férias da Páscoa.</div>
+                        <div class="vocab-tip">Pronúncia: nu-za-von vuá-ia-jê pan-dan lê va-cânse de páque</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Elle attend le Père Noël depuis une heure. <span class="vocab-ipa-word">/ɛl‿ a.tɑ̃ lə pɛʁ no.ɛl də.pɥi yn‿ œʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Elle attend le Père Noël depuis une heure.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ela está à espera do Pai Natal há uma hora.</div>
+                        <div class="vocab-tip">Pronúncia: éla-tan le pér no-éle de-puí u-nér</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">J'ai acheté les décorations de Noël il y a une semaine. <span class="vocab-ipa-word">/ʒe a.ʃə.te le de.kɔ.ʁa.sjɔ̃ də no.ɛl il i a yn sə.mɛn/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`J'ai acheté les décorations de Noël il y a une semaine.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Comprei as decorações de Natal há uma semana.</div>
+                        <div class="vocab-tip">Pronúncia: jê ax-tê lê dê-co-Ra-si-on de no-éle i li á un se-méne</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Nous avons mangé du chocolat pendant tout le week-end de Pâques. <span class="vocab-ipa-word">/nu.z‿ a.vɔ̃ mɑ̃.ʒe dy ʃɔ.kɔ.la pɑ̃.dɑ̃ tu lə wik.ɛnd də pak/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Nous avons mangé du chocolat pendant tout le week-end de Pâques.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Comemos chocolate durante todo o fim de semana da Páscoa.</div>
+                        <div class="vocab-tip">Pronúncia: nu-za-von man-jê du xo-co-lá pan-dan tu le uí-quénde de páque</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Il organise sa fête d'anniversaire depuis le mois dernier. <span class="vocab-ipa-word">/il‿ ɔʁ.ɡa.niz sa fɛt da.ni.vɛʁ.sɛʁ də.pɥi lə mwa dɛʁ.nje/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Il organise sa fête d'anniversaire depuis le mois dernier.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ele está a organizar a sua festa de aniversário desde o mês passado.</div>
+                        <div class="vocab-tip">Pronúncia: i-lor-ga-níze sa féte da-ni-vér-sér de-puí le muá dér-ni-ê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">On a lancé les feux d'artifice il y a quelques minutes. <span class="vocab-ipa-word">/ɔ̃.n‿ a lɑ̃.se le fø daʁ.ti.fis il i a kɛl.kə mi.nyt/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`On a lancé les feux d'artifice il y a quelques minutes.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Lançámos os fogos de artifício há alguns minutos.</div>
+                        <div class="vocab-tip">Pronúncia: on-á lan-sê lê fé dar-ti-físse i li á quél-que mi-núte</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Elle a préparé le gâteau d'anniversaire pendant toute l'après-midi. <span class="vocab-ipa-word">/ɛl a pʁe.pa.ʁe lə ɡa.to da.ni.vɛʁ.sɛʁ pɑ̃.dɑ̃ tut la.pʁɛ.mi.di/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Elle a préparé le gâteau d'anniversaire pendant toute l'après-midi.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ela preparou o bolo de aniversário durante toda a tarde.</div>
+                        <div class="vocab-tip">Pronúncia: éla pre-pa-Rê le ga-tô da-ni-vér-sér pan-dan túte la-pré-mi-dí</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grupo 2: Mais Eventos e Celebrações -->
+            <h4 class="title-font text-2xl text-center fr-blue-text mt-8 mb-4">Eventos, Celebrações e o Tempo</h4>
+            <div class="vocab-grid">
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Bonne année et bonne santé ! <span class="vocab-ipa-word">/bɔ.n‿ a.ne e bɔn sɑ̃.te/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Bonne année et bonne santé !`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Feliz ano novo e boa saúde!</div>
+                        <div class="vocab-tip">Pronúncia: bó-na-nê e bón san-tê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Nous avons décoré le sapin de Noël il y a trois jours. <span class="vocab-ipa-word">/nu.z‿ a.vɔ̃ de.kɔ.ʁe lə sa.pɛ̃ də no.ɛl il i a tʁwa ʒuʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Nous avons décoré le sapin de Noël il y a trois jours.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Decorámos a árvore de Natal há três dias.</div>
+                        <div class="vocab-tip">Pronúncia: nu-za-von dê-co-Rê le sa-pan de no-éle i li á truá júr</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Je cherche un cadeau pour la fête des Mères depuis ce matin. <span class="vocab-ipa-word">/ʒə ʃɛʁʃ ɛ̃ ka.do puʁ la fɛt de mɛʁ də.pɥi sə ma.tɛ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Je cherche un cadeau pour la fête des Mères depuis ce matin.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Procuro um presente para o Dia da Mãe desde esta manhã.</div>
+                        <div class="vocab-tip">Pronúncia: je xérxe an ca-dô pur la féte dê mér de-puí se ma-tan</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Ils ont chanté des chansons de Noël pendant le réveillon. <span class="vocab-ipa-word">/il.z‿ ɔ̃ ʃɑ̃.te de ʃɑ̃.sɔ̃ də no.ɛl pɑ̃.dɑ̃ lə ʁe.vɛ.jɔ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Ils ont chanté des chansons de Noël pendant le réveillon.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Eles cantaram canções de Natal durante a consoada.</div>
+                        <div class="vocab-tip">Pronúncia: il-zon xan-tê dê xan-son de no-éle pan-dan le Rê-ve-i-on</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Tu as ouvert tes cadeaux il y a combien de temps ? <span class="vocab-ipa-word">/ty a.z‿ u.vɛʁ tɛ ka.do il i a kɔ̃.bjɛ̃ də tɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Tu as ouvert tes cadeaux il y a combien de temps ?`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Abriste os teus presentes há quanto tempo?</div>
+                        <div class="vocab-tip">Pronúncia: tu á-zu-vér tê ca-dô i li á con-bi-an de tan</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les enfants cherchent les œufs de Pâques dans le jardin depuis dix minutes. <span class="vocab-ipa-word">/le.z‿ ɑ̃.fɑ̃ ʃɛʁʃ le.z‿ ø də pak dɑ̃ lə ʒaʁ.dɛ̃ də.pɥi di mi.nyt/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les enfants cherchent les œufs de Pâques dans le jardin depuis dix minutes.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">As crianças procuram os ovos da Páscoa no jardim há dez minutos.</div>
+                        <div class="vocab-tip">Pronúncia: lê-zan-fan xérxe lê-zé de páque dan le jar-dan de-puí di mi-núte</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">J'ai envoyé les invitations pour la fête il y a une semaine. <span class="vocab-ipa-word">/ʒe ɑ̃.vwa.je le.z‿ ɛ̃.vi.ta.sjɔ̃ puʁ la fɛt il i a yn sə.mɛn/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`J'ai envoyé les invitations pour la fête il y a une semaine.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Enviei os convites para a festa há uma semana.</div>
+                        <div class="vocab-tip">Pronúncia: jê an-vuá-iê lê-zan-vi-ta-si-on pur la féte i li á un se-méne</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Nous avons dansé pendant toute la soirée du Nouvel An. <span class="vocab-ipa-word">/nu.z‿ a.vɔ̃ dɑ̃.se pɑ̃.dɑ̃ tut la swa.ʁe dy nu.vɛl‿ ɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Nous avons dansé pendant toute la soirée du Nouvel An.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Nós dançámos durante toda a noite de Ano Novo.</div>
+                        <div class="vocab-tip">Pronúncia: nu-za-von dan-sê pan-dan túte la suá-Rê du nu-vél-an</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Il attend ce jour spécial depuis des mois. <span class="vocab-ipa-word">/il‿ a.tɑ̃ sə ʒuʁ spe.sjal də.pɥi de mwa/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Il attend ce jour spécial depuis des mois.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ele está à espera deste dia especial há meses.</div>
+                        <div class="vocab-tip">Pronúncia: i-la-tan se júr spê-si-ále de-puí dê muá</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Joyeuses Pâques à tous ! <span class="vocab-ipa-word">/ʒwa.jøz pak a tus/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Joyeuses Pâques à tous !`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Feliz Páscoa a todos!</div>
+                        <div class="vocab-tip">Pronúncia: juá-iéze páque á tússe</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Grupo 3: Preposições em Ação no Quotidiano -->
+            <h4 class="title-font text-2xl text-center fr-blue-text mt-8 mb-4">No Quotidiano (Depuis, Pendant, Il y a)</h4>
+            <div class="vocab-grid">
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le repas de Noël a duré pendant plus de trois heures. <span class="vocab-ipa-word">/lə ʁə.pa də no.ɛl a dy.ʁe pɑ̃.dɑ̃ ply də tʁwa.z‿ œʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le repas de Noël a duré pendant plus de trois heures.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A refeição de Natal durou mais de três horas.</div>
+                        <div class="vocab-tip">Pronúncia: le Re-pá de no-éle á du-Rê pan-dan plu de truá-zér</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">J'ai préparé la liste des invités il y a longtemps. <span class="vocab-ipa-word">/ʒe pʁe.pa.ʁe la list de.z‿ ɛ̃.vi.te il i a lɔ̃.tɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`J'ai préparé la liste des invités il y a longtemps.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Preparei a lista de convidados há muito tempo.</div>
+                        <div class="vocab-tip">Pronúncia: jê pre-pa-Rê la líste dê-zan-vi-tê i li á lon-tan</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Elle pense à son anniversaire depuis janvier. <span class="vocab-ipa-word">/ɛl pɑ̃s a sɔ̃.n‿ a.ni.vɛʁ.sɛʁ də.pɥi ʒɑ̃.vje/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Elle pense à son anniversaire depuis janvier.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ela pensa no seu aniversário desde janeiro.</div>
+                        <div class="vocab-tip">Pronúncia: él pânse á son-a-ni-vér-sér de-puí jan-vi-ê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le 14 juillet est la fête nationale en France. <span class="vocab-ipa-word">/lə ka.tɔʁz ʒɥi.jɛ ɛ la fɛt na.sjɔ.nal ɑ̃ fʁɑ̃s/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le 14 juillet est la fête nationale en France.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O 14 de julho é a festa nacional em França.</div>
+                        <div class="vocab-tip">Pronúncia: le ca-tórze jui-ié é la féte na-si-o-nále an frânse</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Nous avons regardé le défilé militaire pendant une heure. <span class="vocab-ipa-word">/nu.z‿ a.vɔ̃ ʁə.ɡaʁ.de lə de.fi.le mi.li.tɛʁ pɑ̃.dɑ̃.t‿ yn‿ œʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Nous avons regardé le défilé militaire pendant une heure.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Vimos o desfile militar durante uma hora.</div>
+                        <div class="vocab-tip">Pronúncia: nu-za-von Re-gar-dê le dê-fi-lê mi-li-tér pan-dan-tu-nér</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">J'ai assisté à ce festival il y a deux ans. <span class="vocab-ipa-word">/ʒe a.sis.te a sə fɛs.ti.val il i a dø.z‿ ɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`J'ai assisté à ce festival il y a deux ans.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Participei neste festival há dois anos.</div>
+                        <div class="vocab-tip">Pronúncia: jê a-sis-tê á se fes-ti-vále i li á dê-zan</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Il pleut depuis ce matin, la fête en plein air est annulée. <span class="vocab-ipa-word">/il plø də.pɥi sə ma.tɛ̃ la fɛt ɑ̃ plɛ.n‿ ɛʁ ɛ.t‿ a.ny.le/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Il pleut depuis ce matin, la fête en plein air est annulée.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Chove desde esta manhã, a festa ao ar livre foi cancelada.</div>
+                        <div class="vocab-tip">Pronúncia: il plé de-puí se ma-tan, la féte an plen-ér é-ta-nu-lê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">J'ai offert un bouquet de fleurs il y a un instant. <span class="vocab-ipa-word">/ʒe ɔ.fɛʁ ɛ̃ bu.kɛ də flœʁ il i a ɛ̃.n‿ ɛ̃s.tɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`J'ai offert un bouquet de fleurs il y a un instant.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ofereci um ramo de flores há um instante.</div>
+                        <div class="vocab-tip">Pronúncia: jê ô-fér an bu-quê de flér i li á an-an-stan</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Pendant le carnaval, les gens se déguisent. <span class="vocab-ipa-word">/pɑ̃.dɑ̃ lə kaʁ.na.val le ʒɑ̃ sə de.ɡiz/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Pendant le carnaval, les gens se déguisent.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Durante o carnaval, as pessoas disfarçam-se.</div>
+                        <div class="vocab-tip">Pronúncia: pan-dan le car-na-vále, lê jan se dê-guíze</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Ma grand-mère prépare la dinde de Noël depuis 8 heures du matin. <span class="vocab-ipa-word">/ma ɡʁɑ̃ mɛʁ pʁe.paʁ la dɛ̃d də no.ɛl də.pɥi ɥi.t‿ œʁ dy ma.tɛ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Ma grand-mère prépare la dinde de Noël depuis 8 heures du matin.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A minha avó está a preparar o peru de Natal desde as 8 da manhã.</div>
+                        <div class="vocab-tip">Pronúncia: ma gran-mér pre-pár la dânde de no-éle de-puí uí-tér du ma-tan</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">J'ai mangé trop de gâteau il y a une heure. <span class="vocab-ipa-word">/ʒe mɑ̃.ʒe tʁo də ɡa.to il i a yn‿ œʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`J'ai mangé trop de gâteau il y a une heure.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Comi demasiado bolo há uma hora.</div>
+                        <div class="vocab-tip">Pronúncia: jê man-jê trô de ga-tô i li á u-nér</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Nous avons discuté en famille pendant le dîner. <span class="vocab-ipa-word">/nu.z‿ a.vɔ̃ dis.ky.te ɑ̃ fa.mij pɑ̃.dɑ̃ lə di.ne/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Nous avons discuté en famille pendant le dîner.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Conversámos em família durante o jantar.</div>
+                        <div class="vocab-tip">Pronúncia: nu-za-von dis-cu-tê an fa-mí-ie pan-dan le di-nê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Elle est en France depuis son mariage. <span class="vocab-ipa-word">/ɛl‿ ɛ.t‿ ɑ̃ fʁɑ̃s də.pɥi sɔ̃ maʁ.jaʒ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Elle est en France depuis son mariage.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ela está em França desde o seu casamento.</div>
+                        <div class="vocab-tip">Pronúncia: él é-tan frânse de-puí son ma-Ri-áje</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">On a fait la fête il y a un mois pour son diplôme. <span class="vocab-ipa-word">/ɔ̃.n‿ a fɛ la fɛt il i a ɛ̃ mwa puʁ sɔ̃ di.plom/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`On a fait la fête il y a un mois pour son diplôme.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Fizemos a festa há um mês pelo seu diploma.</div>
+                        <div class="vocab-tip">Pronúncia: on-á fé la féte i li á an muá pur son di-plôme</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La tradition de la galette des rois existe depuis des siècles. <span class="vocab-ipa-word">/la tʁa.di.sjɔ̃ də la ɡa.lɛt de ʁwa ɛɡ.zist də.pɥi de sjɛkl/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La tradition de la galette des rois existe depuis des siècles.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A tradição do bolo-rei existe há séculos.</div>
+                        <div class="vocab-tip">Pronúncia: la tra-di-si-on de la ga-léte dê ruá ég-zíste de-puí dê si-é-cle</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Je suis resté chez mes cousins pendant une semaine. <span class="vocab-ipa-word">/ʒə sɥi ʁɛs.te ʃe mɛ ku.zɛ̃ pɑ̃.dɑ̃.t‿ yn sə.mɛn/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Je suis resté chez mes cousins pendant une semaine.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Fiquei em casa dos meus primos durante uma semana.</div>
+                        <div class="vocab-tip">Pronúncia: je suí Rés-tê xê mê cu-zan pan-dan-tun se-méne</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">J'ai appris cette nouvelle il y a à peine cinq minutes. <span class="vocab-ipa-word">/ʒe a.pʁi sɛt nu.vɛl il i a a pɛn sɛ̃k mi.nyt/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`J'ai appris cette nouvelle il y a à peine cinq minutes.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Soube desta notícia há apenas cinco minutos.</div>
+                        <div class="vocab-tip">Pronúncia: jê a-prí séte nu-véle i li á á péne sank mi-núte</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Nous n'avons pas de nouvelles de lui depuis son départ. <span class="vocab-ipa-word">/nu na.vɔ̃ pa də nu.vɛl də lɥi də.pɥi sɔ̃ de.paʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Nous n'avons pas de nouvelles de lui depuis son départ.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Não temos notícias dele desde a sua partida.</div>
+                        <div class="vocab-tip">Pronúncia: nu na-von pá de nu-véle de luí de-puí son dê-pár</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Pendant son discours, tout le monde était silencieux. <span class="vocab-ipa-word">/pɑ̃.dɑ̃ sɔ̃ dis.kuʁ tu lə mɔ̃d‿ e.tɛ si.lɑ̃.sjø/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Pendant son discours, tout le monde était silencieux.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Durante o seu discurso, toda a gente estava em silêncio.</div>
+                        <div class="vocab-tip">Pronúncia: pan-dan son dis-cúr, tu le mônde ê-té si-lan-si-é</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Il a commencé ce travail il y a six mois. <span class="vocab-ipa-word">/il a kɔ.mɑ̃.se sə tʁa.vaj il i a si mwa/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Il a commencé ce travail il y a six mois.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ele começou este trabalho há seis meses.</div>
+                        <div class="vocab-tip">Pronúncia: ila co-man-sê se tra-váie i li á si muá</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Je vis ici depuis que je suis né(e). <span class="vocab-ipa-word">/ʒə vi.z‿ i.si də.pɥi kə ʒə sɥi ne/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Je vis ici depuis que je suis né.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Moro aqui desde que nasci.</div>
+                        <div class="vocab-tip">Pronúncia: je ví-zi-sí de-puí que je suí nê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Nous avons attendu le bus pendant 20 minutes. <span class="vocab-ipa-word">/nu.z‿ a.vɔ̃.z‿ a.tɑ̃.dy lə bys pɑ̃.dɑ̃ vɛ̃ mi.nyt/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Nous avons attendu le bus pendant 20 minutes.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Esperámos pelo autocarro durante 20 minutos.</div>
+                        <div class="vocab-tip">Pronúncia: nu-za-von-za-tan-du le bus pan-dan van mi-núte</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">J'ai vu ce film il y a très longtemps. <span class="vocab-ipa-word">/ʒe vy sə film il i a tʁɛ lɔ̃.tɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`J'ai vu ce film il y a très longtemps.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Vi este filme há muito tempo.</div>
+                        <div class="vocab-tip">Pronúncia: jê vu se filme i li á tré lon-tan</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le magasin est fermé depuis lundi. <span class="vocab-ipa-word">/lə ma.ɡa.zɛ̃ ɛ fɛʁ.me də.pɥi lœ̃.di/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le magasin est fermé depuis lundi.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A loja está fechada desde segunda-feira.</div>
+                        <div class="vocab-tip">Pronúncia: le ma-ga-zan é fér-mê de-puí lan-dí</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Elle a dormi pendant tout le voyage en train. <span class="vocab-ipa-word">/ɛl a dɔʁ.mi pɑ̃.dɑ̃ tu lə vwa.jaʒ ɑ̃ tʁɛ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Elle a dormi pendant tout le voyage en train.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Ela dormiu durante toda a viagem de comboio.</div>
+                        <div class="vocab-tip">Pronúncia: éla dor-mí pan-dan tu le vuá-iáje an tran</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Nous nous sommes rencontrés il y a exactement un an. <span class="vocab-ipa-word">/nu nu sɔm ʁɑ̃.kɔ̃.tʁe il i a ɛɡ.zak.tə.mɑ̃ ɛ̃.n‿ ɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Nous nous sommes rencontrés il y a exactement un an.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Conhecemo-nos há exatamente um ano.</div>
+                        <div class="vocab-tip">Pronúncia: nu nu sóme Ran-con-trê i li á ég-zac-te-man an-an</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Depuis combien de temps attendez-vous ? <span class="vocab-ipa-word">/də.pɥi kɔ̃.bjɛ̃ də tɑ̃ a.tɑ̃.de vu/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Depuis combien de temps attendez-vous ?`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Há quanto tempo está à espera?</div>
+                        <div class="vocab-tip">Pronúncia: de-puí con-bi-an de tan a-tan-dê vu</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">J'ai travaillé sur ce projet pendant six mois. <span class="vocab-ipa-word">/ʒe tʁa.va.je syʁ sə pʁɔ.ʒɛ pɑ̃.dɑ̃ si mwa/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`J'ai travaillé sur ce projet pendant six mois.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Trabalhei neste projeto durante seis meses.</div>
+                        <div class="vocab-tip">Pronúncia: jê tra-va-iê sur se pro-jé pan-dan si muá</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Ils ont déménagé il y a quelques semaines. <span class="vocab-ipa-word">/il.z‿ ɔ̃ de.me.na.ʒe il i a kɛl.kə sə.mɛn/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Ils ont déménagé il y a quelques semaines.`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Eles mudaram-se há algumas semanas.</div>
+                        <div class="vocab-tip">Pronúncia: il-zon dê-mê-na-jê i li á quél-que se-méne</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secção 4: Texto e Quiz -->
+        <section>
+            <h3 class="section-header"><span>✍️</span>Texto e Quiz</h3>
+            <div class="text-container">
+                <h4 class="title-font text-xl text-blue-800 mb-4 border-b border-gray-200 pb-2">Les Traditions de Noël chez les Martin</h4>
+                <p class="text-gray-700">
+                    Chez la famille Martin, on adore Noël. Ils préparent cette fête depuis début décembre. Sophie, la mère, cuisine des biscuits traditionnels. Elle fait la même recette depuis qu'elle est toute petite. Cette année, elle a essayé une nouvelle recette de bûche de Noël il y a trois jours, et c'était délicieux.
+                </p>
+                <p class="text-gray-700 mt-4">
+                    Le père, Jean, s'occupe du sapin. Il a acheté un grand sapin il y a une semaine. Pendant tout le week-end, les enfants, Léo et Chloé, l'ont aidé à le décorer. Ils ont installé les guirlandes et les boules colorées. Léo attend le 24 décembre avec impatience depuis le mois de novembre !
+                </p>
+                <p class="text-gray-700 mt-4">
+                    Le jour du réveillon, toute la famille se réunit. Les grands-parents sont arrivés il y a une heure. Ils ont apporté beaucoup de cadeaux. Le dîner a duré pendant plus de quatre heures. On a mangé de la dinde, du foie gras et beaucoup d'autres bonnes choses. Après le dîner, ils ont ouvert les cadeaux. Cela fait de nombreuses années que la famille Martin célèbre Noël de cette façon, et c'est une tradition qu'ils espèrent garder encore longtemps.
+                </p>
+            </div>
+            
+            <div class="quiz-container">
+                <h4 class="title-font text-xl text-blue-800 mb-4 border-b border-blue-200 pb-2">Quiz de Compreensão</h4>
+                <ol>
+                    <li>Quand est-ce que Jean a acheté le sapin de Noël ?
+                        <ul><li>A) Il y a trois jours.</li><li>B) Pendant le week-end.</li><li>C) Il y a une semaine.</li></ul>
+                    </li>
+                    <li class="mt-4">Combien de temps a duré le dîner du réveillon ?
+                        <ul><li>A) Pendant une heure.</li><li>B) Pendant plus de quatre heures.</li><li>C) Depuis le début de la soirée.</li></ul>
+                    </li>
+                    <li class="mt-4">Depuis quand est-ce que Sophie fait la même recette de biscuits ?
+                        <ul><li>A) Depuis l'année dernière.</li><li>B) Depuis qu'elle est toute petite.</li><li>C) Depuis une semaine.</li></ul>
+                    </li>
+                </ol>
+                <details>
+                    <summary>Ver Gabarito do Quiz</summary>
+                    <div class="answer">1-C, 2-B, 3-B</div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Secção 5: Vocabulário da Aula (Convertido para Cards Mobile) -->
+        <section>
+            <h3 class="section-header"><span>📚</span>Vocabulário da Aula</h3>
+            
+            <div class="vocab-grid">
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Noël (m) <span class="vocab-ipa-word">/nɔ.ɛl/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Noël`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O Natal</div>
+                        <div class="vocab-tip">Pronúncia: no-éle</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Pâques (f, pl) <span class="vocab-ipa-word">/pak/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Pâques`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A Páscoa</div>
+                        <div class="vocab-tip">Pronúncia: páque</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Un anniversaire <span class="vocab-ipa-word">/ɛ̃.n‿ a.ni.vɛʁ.sɛʁ/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Un anniversaire`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Um aniversário</div>
+                        <div class="vocab-tip">Pronúncia: an-a-ni-vér-sér</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le Nouvel An <span class="vocab-ipa-word">/lə nu.vɛl‿ ɑ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le Nouvel An`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O Ano Novo</div>
+                        <div class="vocab-tip">Pronúncia: le nu-vél-an</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Une fête <span class="vocab-ipa-word">/yn fɛt/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Une fête`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Uma festa / feriado</div>
+                        <div class="vocab-tip">Pronúncia: un féte</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Un cadeau <span class="vocab-ipa-word">/ɛ̃ ka.do/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Un cadeau`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Um presente</div>
+                        <div class="vocab-tip">Pronúncia: an ca-dô</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le sapin de Noël <span class="vocab-ipa-word">/lə sa.pɛ̃ də nɔ.ɛl/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le sapin de Noël`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A árvore de Natal</div>
+                        <div class="vocab-tip">Pronúncia: le sa-pan de no-éle</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les décorations (f) <span class="vocab-ipa-word">/le de.kɔ.ʁa.sjɔ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les décorations`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">As decorações</div>
+                        <div class="vocab-tip">Pronúncia: lê dê-co-Ra-si-on</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Le réveillon <span class="vocab-ipa-word">/lə ʁe.vɛ.jɔ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Le réveillon`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A consoada / noite de festa</div>
+                        <div class="vocab-tip">Pronúncia: le Rê-ve-i-on</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Un gâteau <span class="vocab-ipa-word">/ɛ̃ ɡɑ.to/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Un gâteau`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Um bolo</div>
+                        <div class="vocab-tip">Pronúncia: an ga-tô</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les vœux (m) <span class="vocab-ipa-word">/le vø/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les vœux`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Os votos (de boas festas)</div>
+                        <div class="vocab-tip">Pronúncia: lê vé</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Une tradition <span class="vocab-ipa-word">/yn tʁa.di.sjɔ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Une tradition`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Uma tradição</div>
+                        <div class="vocab-tip">Pronúncia: un tra-di-si-on</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">La famille <span class="vocab-ipa-word">/la fa.mij/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`La famille`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">A família</div>
+                        <div class="vocab-tip">Pronúncia: la fa-mí-ie</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les amis (m) <span class="vocab-ipa-word">/le.z‿ a.mi/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les amis`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Os amigos</div>
+                        <div class="vocab-tip">Pronúncia: lê-za-mí</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Un invité <span class="vocab-ipa-word">/ɛ̃.n‿ ɛ̃.vi.te/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Un invité`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Um convidado</div>
+                        <div class="vocab-tip">Pronúncia: an-an-vi-tê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Une invitation <span class="vocab-ipa-word">/yn ɛ̃.vi.ta.sjɔ̃/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Une invitation`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Um convite</div>
+                        <div class="vocab-tip">Pronúncia: un an-vi-ta-si-on</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Fêter <span class="vocab-ipa-word">/fɛ.te/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Fêter`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Festejar / Celebrar</div>
+                        <div class="vocab-tip">Pronúncia: fê-tê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Organiser <span class="vocab-ipa-word">/ɔʁ.ɡa.ni.ze/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Organiser`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Organizar</div>
+                        <div class="vocab-tip">Pronúncia: or-ga-ni-zê</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Les feux d'artifice (m) <span class="vocab-ipa-word">/le fø daʁ.ti.fis/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Les feux d'artifice`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">O fogo de artifício</div>
+                        <div class="vocab-tip">Pronúncia: lê fé dar-ti-físse</div>
+                    </div>
+                </div>
+
+                <div class="vocab-item">
+                    <div class="vocab-top">
+                        <div class="vocab-fr">Un jour férié <span class="vocab-ipa-word">/ɛ̃ ʒuʁ fe.ʁje/</span></div>
+                        <button class="audio-btn" onclick="playAudio(`Un jour férié`)">🔊</button>
+                    </div>
+                    <div class="vocab-details">
+                        <div class="vocab-pt">Um feriado</div>
+                        <div class="vocab-tip">Pronúncia: an júr fê-Ri-ê</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secção 6: Exercícios Práticos -->
+        <section>
+            <h3 class="section-header"><span>✏️</span>Exercícios Práticos</h3>
+            <div class="exercises-container">
+                <p class="mb-4">Complete as frases com <code>depuis</code>, <code>pendant</code> ou <code>il y a</code>.</p>
+                <ol class="list-decimal pl-5 space-y-4">
+                    <li>J'ai visité Paris <span class="fill-in-blank"></span> trois ans.</li>
+                    <li>Elle apprend le français <span class="fill-in-blank"></span> septembre.</li>
+                    <li>Nous avons regardé un film <span class="fill-in-blank"></span> deux heures hier soir.</li>
+                    <li>Il est arrivé <span class="fill-in-blank"></span> une semaine.</li>
+                    <li>Je travaille dans cette entreprise <span class="fill-in-blank"></span> 2022.</li>
+                    <li>Ils ont parlé au téléphone <span class="fill-in-blank"></span> longtemps.</li>
+                    <li>Je n'ai pas vu mon frère <span class="fill-in-blank"></span> Noël dernier.</li>
+                    <li>Le bébé a dormi <span class="fill-in-blank"></span> toute la nuit.</li>
+                    <li>Elle a commencé son nouveau travail <span class="fill-in-blank"></span> un mois.</li>
+                    <li>Nous attendons le bus <span class="fill-in-blank"></span> 20 minutes (et nous attendons encore).</li>
+                    <li>J'ai habité en Espagne <span class="fill-in-blank"></span> cinq ans (mais je n'y habite plus).</li>
+                    <li>Le téléphone a sonné <span class="fill-in-blank"></span> quelques secondes.</li>
+                    <li>Combien de temps as-tu étudié <span class="fill-in-blank"></span> l'examen ?</li>
+                    <li>Elle est malade <span class="fill-in-blank"></span> mardi.</li>
+                    <li>J'ai fini ce livre <span class="fill-in-blank"></span> une heure.</li>
+                </ol>
+                <details>
+                    <summary>Ver Gabarito dos Exercícios</summary>
+                    <div class="answer">
+                        1. il y a | 2. depuis | 3. pendant | 4. il y a | 5. depuis | 6. pendant | 7. depuis | 8. pendant | 9. il y a | 10. depuis | 11. pendant | 12. il y a | 13. pendant | 14. depuis | 15. il y a
+                    </div>
+                </details>
+            </div>
+        </section>
+        
+        <!-- Secção 7: Conclusão -->
+        <section>
+            <h3 class="section-header"><span>🏁</span>Conclusão e Como Continuar a Aprender</h3>
+            <div class="grammar-box">
+                <p><strong>Félicitations !</strong> Chegou ao fim da Aula 30 e ao final do Módulo 3! Dominar as preposições de tempo <code>depuis</code>, <code>pendant</code> e <code>il y a</code> é absolutamente essencial para falar sobre o passado com precisão. Agora consegue contar histórias, falar de tradições e situar eventos no tempo de forma muito mais clara, um passo fundamental para a fluidez.</p>
+                
+                <h4 class="mt-4 mb-2 text-xl font-bold">Dicas para praticar:</h4>
+                <ul class="list-disc pl-5 space-y-2 text-gray-700">
+                    <li><strong>Conte a sua Linha do Tempo:</strong> Pense em eventos importantes da sua vida e descreva-os. "Je suis né(e) <strong>il y a</strong> X ans." "J'ai étudié à l'université <strong>pendant</strong> 4 ans." "Je travaille ici <strong>depuis</strong> 2021."</li>
+                    <li><strong>Analise Notícias:</strong> Leia os títulos de notícias em francês. Eles usam estas preposições constantemente para situar os eventos. Tente perceber a lógica por trás de cada escolha.</li>
+                    <li><strong>Pergunte e Responda:</strong> Crie perguntas para si mesmo. "Depuis quand est-ce que tu apprends le français ?" "Qu'est-ce que tu as fait pendant le week-end ?" As respostas ajudarão a solidificar as regras.</li>
+                </ul>
+                <p class="mt-4 text-center">No próximo módulo (Nível B2), vamos dar um salto gigante! Mergulharemos no mundo das <strong>viagens internacionais, aeroportos, hotéis e da cultura francesa</strong>, usando estruturas muito mais complexas. Prepare-se para a viagem! <strong class="fr-blue-text">Bon voyage !</strong></p>
+            </div>
+        </section>
+
+        <!-- Botão Voltar ao Menu (RODAPÉ) -->
+        <a href="https://espaco-liberdade.github.io/FRA/" class="menu-btn mt-8">
+            ⬅ VOLTAR AO MENU PRINCIPAL
+        </a>
+
+        <!-- Rodapé Visual -->
+        <footer class="page-footer">
+            <p class="text-xs text-gray-500">Apostila de Francês Completa - Aula 30</p>
+            <div class="footer-line">
+                <div class="w-1/3 fr-blue-bg"></div>
+                <div class="w-1/3 bg-white"></div>
+                <div class="w-1/3 fr-red-bg"></div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- SCRIPT DE ÁUDIO (Web Speech API Otimizada) -->
+    <script>
+        let voices = [];
+        
+        // Função para carregar as vozes do sistema
+        function loadVoices() { 
+            voices = window.speechSynthesis.getVoices(); 
+        }
+        
+        // Gatilho essencial para carregamento assíncrono no Mobile/Android
+        if (window.speechSynthesis.onvoiceschanged !== undefined) {
+            window.speechSynthesis.onvoiceschanged = loadVoices;
+        }
+        
+        // Tentativa de carregamento imediato
+        loadVoices();
+
+        // Função de disparo do Áudio Nativo
+        function playAudio(text) {
+            if ('speechSynthesis' in window) {
+                // Cancela o áudio atual caso o aluno clique rapidamente em outro
+                window.speechSynthesis.cancel();
+
+                // Converte para minúsculas para otimizar leitura silábica/fonética
+                const textToRead = text.toLowerCase();
+                const utterance = new SpeechSynthesisUtterance(textToRead);
+                
+                // Força o idioma para FRANCÊS
+                utterance.lang = 'fr-FR'; 
+                utterance.rate = 0.85; // Velocidade ideal para aprendizagem
+
+                // Recarrega vozes se a array estiver vazia (bug comum no Android)
+                if (voices.length === 0) {
+                    voices = window.speechSynthesis.getVoices();
+                }
+                
+                // LÓGICA DE SELEÇÃO INTELIGENTE DE VOZ (Anti-sotaque Português)
+                let targetVoice = voices.find(voice => 
+                    voice.lang === 'fr-FR' && (voice.name.includes('Premium') || voice.name.includes('Google') || voice.name.includes('Enhanced') || voice.name.includes('Thomas') || voice.name.includes('Marie'))
+                );
+
+                if (!targetVoice) {
+                    targetVoice = voices.find(voice => voice.lang === 'fr-FR' && !voice.localService);
+                }
+
+                if (!targetVoice) {
+                    targetVoice = voices.find(voice => voice.lang === 'fr-FR');
+                }
+
+                if (!targetVoice) {
+                    targetVoice = voices.find(voice => voice.lang.startsWith('fr'));
+                }
+
+                if (targetVoice) {
+                    utterance.voice = targetVoice;
+                }
+
+                // Toca o áudio
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert("Desculpe, a tecnologia de áudio não é suportada no seu navegador. Tente utilizar o Google Chrome ou Safari.");
+            }
+        }
+    </script>
+</body>
+</html>
